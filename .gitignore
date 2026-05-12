@@ -1,0 +1,40 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+.DS_Store
+dist
+*.local
+
+# Editor directories and files
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# 依赖包
+node_modules/
+
+# UniApp 编译产物
+unpackage/
+dist/
+
+# 编辑器配置
+.hbuilderx/
+.idea/
+.vscode/
+
+# 本地环境变量
+.env.local
+.env.*.local
+
+# 系统文件
+Thumbs.db
